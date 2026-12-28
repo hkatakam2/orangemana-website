@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orange Mana — Trading Card Commerce &amp; Inventory Software</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --accent: #f97316; --text: #f8fafc; --muted: #94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header, section, footer { max-width: 900px; margin: 0 auto; padding: 3rem 1.5rem; }
+    nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3.5rem; }
+    .logo { font-weight: 800; font-size: 1.25rem; color: var(--accent); letter-spacing: 0.5px; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; }
+    nav a:hover { color: var(--text); }
+    h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 1rem; }
+    .lead { font-size: 1.15rem; color: var(--muted); max-width: 680px; margin-bottom: 2rem; }
+    .cta { display: inline-block; background: var(--accent); color: #fff; padding: 0.75rem 1.4rem; border-radius: 8px; text-decoration: none; font-weight: 600; }
+    h2 { font-size: 1.5rem; margin-bottom: 1.25rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+    .card { background: var(--card); padding: 1.5rem; border-radius: 10px; border: 1px solid #334155; }
+    .card h3 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1.1rem; }
+    .card p, .muted { color: var(--muted); font-size: 0.95rem; }
+    .legal { border-top: 1px solid #334155; padding-top: 2rem; font-size: 0.85rem; color: var(--muted); }
+    .legal h3 { color: var(--text); margin: 1rem 0 0.35rem; font-size: 0.95rem; }
+    footer { border-top: 1px solid #334155; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: 0.9rem; }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">ORANGE MANA</div>
+      <div>
+        <a href="#features">Platform</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <h1>Data-driven inventory and pricing tools for trading card commerce.</h1>
+    <p class="lead">Orange Mana builds catalog indexing, automated sorting workflows, and real-time market analytics to help high-volume trading card retailers manage thousands of SKUs across online marketplaces.</p>
+    <a class="cta" href="mailto:hello@orangemana.com">Contact Our Team</a>
+  </header>
+
+  <section id="features">
+    <h2>How It Works</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>SKU Catalog &amp; Indexing</h3>
+        <p>Standardizes product identifiers across sets, rarities, and finishes to keep marketplace listings accurate at scale.</p>
+      </div>
+      <div class="card">
+        <h3>Market Pricing Analytics</h3>
+        <p>Tracks historical pricing and velocity signals to help sellers prioritize high-demand inventory and reduce manual repricing.</p>
+      </div>
+      <div class="card">
+        <h3>Fulfillment Automation</h3>
+        <p>Connects automated card-sorting hardware with multi-channel order workflows to streamline picking, packing, and shipping.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Orange Mana</h2>
+    <p class="muted">Managing tens of thousands of low-margin, high-velocity trading card SKUs creates operational bottlenecks for modern game stores and distributors. Based in Syracuse, NY, Orange Mana develops cloud-backed data pipelines and inventory automation software designed specifically for the trading card secondary market.</p>
+  </section>
+
+  <section class="legal">
+    <div id="privacy">
+      <h3>Privacy Policy</h3>
+      <p>Orange Mana collects only the contact information you voluntarily provide via email inquiries. We do not sell or rent user information to third parties.</p>
+    </div>
+    <div id="terms">
+      <h3>Terms of Service</h3>
+      <p>Information on this site is provided for general informational purposes regarding Orange Mana's software and platform services.</p>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div>&copy; 2026 Orange Mana. All rights reserved.</div>
+    <div>
+      <a href="mailto:hello@orangemana.com">hello@orangemana.com</a> &middot;
+      <a href="#privacy">Privacy</a> &middot;
+      <a href="#terms">Terms</a>
+    </div>
+  </footer>
+</body>
+</html>
