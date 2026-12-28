@@ -4,85 +4,486 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Orange Mana — Trading Card Commerce &amp; Inventory Software</title>
-  <style>
-    :root { --bg: #0f172a; --card: #1e293b; --accent: #f97316; --text: #f8fafc; --muted: #94a3b8; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
-    header, section, footer { max-width: 900px; margin: 0 auto; padding: 3rem 1.5rem; }
-    nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 3.5rem; }
-    .logo { font-weight: 800; font-size: 1.25rem; color: var(--accent); letter-spacing: 0.5px; }
-    nav a { color: var(--muted); text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; }
-    nav a:hover { color: var(--text); }
-    h1 { font-size: 2.5rem; line-height: 1.2; margin-bottom: 1rem; }
-    .lead { font-size: 1.15rem; color: var(--muted); max-width: 680px; margin-bottom: 2rem; }
-    .cta { display: inline-block; background: var(--accent); color: #fff; padding: 0.75rem 1.4rem; border-radius: 8px; text-decoration: none; font-weight: 600; }
-    h2 { font-size: 1.5rem; margin-bottom: 1.25rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
-    .card { background: var(--card); padding: 1.5rem; border-radius: 10px; border: 1px solid #334155; }
-    .card h3 { color: var(--accent); margin-bottom: 0.5rem; font-size: 1.1rem; }
-    .card p, .muted { color: var(--muted); font-size: 0.95rem; }
-    .legal { border-top: 1px solid #334155; padding-top: 2rem; font-size: 0.85rem; color: var(--muted); }
-    .legal h3 { color: var(--text); margin: 1rem 0 0.35rem; font-size: 0.95rem; }
-    footer { border-top: 1px solid #334155; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: 0.9rem; }
-    footer a { color: var(--accent); text-decoration: none; }
-  </style>
+  <meta
+    name="description"
+    content="Orange Mana builds catalog indexing, automated sorting workflows, and real-time market analytics to help high-volume trading card retailers manage thousands of SKUs across online marketplaces."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://orangemana.com/" />
+  <meta property="og:title" content="Orange Mana — Trading Card Commerce &amp; Inventory Software" />
+  <meta
+    property="og:description"
+    content="Data-driven inventory, SKU indexing, and market pricing tools built for high-volume trading card retailers."
+  />
+  <meta property="og:image" content="https://orangemana.com/assets/hero-sorting.png" />
+  <link rel="canonical" href="https://orangemana.com/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header>
-    <nav>
-      <div class="logo">ORANGE MANA</div>
-      <div>
-        <a href="#features">Platform</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-    <h1>Data-driven inventory and pricing tools for trading card commerce.</h1>
-    <p class="lead">Orange Mana builds catalog indexing, automated sorting workflows, and real-time market analytics to help high-volume trading card retailers manage thousands of SKUs across online marketplaces.</p>
-    <a class="cta" href="mailto:hello@orangemana.com">Contact Our Team</a>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#top" id="brand-logo" aria-label="Orange Mana home">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#141311" />
+          <path d="M16 5.5L25 16L16 26.5L7 16L16 5.5Z" fill="#E85D1A" />
+          <path d="M16 10.5L20.75 16L16 21.5L11.25 16L16 10.5Z" fill="#141311" />
+          <circle cx="16" cy="16" r="1.75" fill="#FAF8F5" />
+        </svg>
+        <span>Orange Mana</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="#features" id="nav-link-platform">Platform</a>
+        <a class="nav-link" href="#workflow" id="nav-link-workflow">Workflow</a>
+        <a class="nav-link" href="#about" id="nav-link-about">About</a>
+        <a class="nav-cta" href="#contact" id="nav-link-contact">Contact Team</a>
+      </nav>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Open navigation menu"
+      >
+        <svg class="icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+        <svg class="icon-close" style="display: none;" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18" />
+          <line x1="18" y1="6" x2="6" y2="18" />
+        </svg>
+      </button>
+    </div>
   </header>
 
-  <section id="features">
-    <h2>How It Works</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>SKU Catalog &amp; Indexing</h3>
-        <p>Standardizes product identifiers across sets, rarities, and finishes to keep marketplace listings accurate at scale.</p>
-      </div>
-      <div class="card">
-        <h3>Market Pricing Analytics</h3>
-        <p>Tracks historical pricing and velocity signals to help sellers prioritize high-demand inventory and reduce manual repricing.</p>
-      </div>
-      <div class="card">
-        <h3>Fulfillment Automation</h3>
-        <p>Connects automated card-sorting hardware with multi-channel order workflows to streamline picking, packing, and shipping.</p>
-      </div>
-    </div>
-  </section>
+  <nav class="mobile-nav" id="nav-menu" aria-label="Mobile navigation">
+    <ul class="mobile-nav-list">
+      <li><a class="mobile-nav-link" href="#features" id="mobile-nav-platform">Platform</a></li>
+      <li><a class="mobile-nav-link" href="#workflow" id="mobile-nav-workflow">Workflow</a></li>
+      <li><a class="mobile-nav-link" href="#about" id="mobile-nav-about">About</a></li>
+      <li><a class="mobile-nav-link" href="#privacy" id="mobile-nav-privacy">Privacy</a></li>
+    </ul>
+    <a class="btn-primary mobile-nav-cta" href="mailto:hello@orangemana.com" id="mobile-nav-contact">Contact Our Team</a>
+  </nav>
 
-  <section id="about">
-    <h2>About Orange Mana</h2>
-    <p class="muted">Managing tens of thousands of low-margin, high-velocity trading card SKUs creates operational bottlenecks for modern game stores and distributors. Based in Syracuse, NY, Orange Mana develops cloud-backed data pipelines and inventory automation software designed specifically for the trading card secondary market.</p>
-  </section>
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">Trading Card Commerce Infrastructure</p>
+          <h1 class="hero-title">Data-driven inventory and pricing tools for trading card commerce.</h1>
+          <p class="hero-lead">
+            Orange Mana builds catalog indexing, automated sorting workflows, and real-time market analytics to help high-volume trading card retailers manage thousands of SKUs across online marketplaces.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="mailto:hello@orangemana.com" id="hero-cta-contact">
+              Contact Our Team
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a class="btn-secondary" href="#workflow" id="hero-cta-workflow">Explore the Workflow</a>
+          </div>
+          <p class="hero-meta">
+            <span>Syracuse, NY</span>
+            <span aria-hidden="true">/</span>
+            <span>Multi-channel SKU &amp; sorting software</span>
+          </p>
+        </div>
 
-  <section class="legal">
-    <div id="privacy">
-      <h3>Privacy Policy</h3>
-      <p>Orange Mana collects only the contact information you voluntarily provide via email inquiries. We do not sell or rent user information to third parties.</p>
-    </div>
-    <div id="terms">
-      <h3>Terms of Service</h3>
-      <p>Information on this site is provided for general informational purposes regarding Orange Mana's software and platform services.</p>
-    </div>
-  </section>
+        <div class="hero-media">
+          <div class="hero-frame">
+            <img
+              class="hero-image"
+              src="./assets/hero-sorting.png"
+              alt="Minimalist matte obsidian trading card optical scanning and sorting tray with neatly aligned sleeved cards on an alabaster desk"
+              width="1152"
+              height="864"
+            />
+          </div>
+          <div class="hero-caption">
+            <span>Optical intake &amp; bin routing</span>
+            <span>SKU &middot; Condition &middot; Finish</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <footer id="contact">
-    <div>&copy; 2026 Orange Mana. All rights reserved.</div>
-    <div>
-      <a href="mailto:hello@orangemana.com">hello@orangemana.com</a> &middot;
-      <a href="#privacy">Privacy</a> &middot;
-      <a href="#terms">Terms</a>
+    <section class="metric-strip" aria-label="Platform capabilities overview">
+      <div class="container metric-grid">
+        <div class="metric-item">
+          <div class="metric-value">Catalog Indexing</div>
+          <div class="metric-label">Unified IDs across sets, rarities &amp; finishes</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">Market Signals</div>
+          <div class="metric-label">Historical pricing &amp; sell-through velocity</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">Hardware Sync</div>
+          <div class="metric-label">Automated sorting to order fulfillment bins</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">Cloud Pipelines</div>
+          <div class="metric-label">Built for high-velocity secondary markets</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 / How It Works</span>
+          <h2 class="section-title">Built for high-SKU retail operations.</h2>
+          <p class="section-lead">
+            Three tightly connected modules remove manual bottlenecks from intake, repricing, and multi-channel order fulfillment.
+          </p>
+        </div>
+
+        <div class="capabilities-grid">
+          <article class="capability-card reveal">
+            <span class="capability-num">01</span>
+            <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ellipse cx="12" cy="5" rx="9" ry="3" />
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3" />
+            </svg>
+            <h3 class="capability-title">SKU Catalog &amp; Indexing</h3>
+            <p class="capability-desc">
+              Standardizes product identifiers across sets, rarities, and finishes to keep marketplace listings accurate at scale.
+            </p>
+            <div class="capability-tag">Set &middot; Variant &middot; Finish mapping</div>
+          </article>
+
+          <article class="capability-card reveal">
+            <span class="capability-num">02</span>
+            <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+              <polyline points="16 7 22 7 22 13" />
+            </svg>
+            <h3 class="capability-title">Market Pricing Analytics</h3>
+            <p class="capability-desc">
+              Tracks historical pricing and velocity signals to help sellers prioritize high-demand inventory and reduce manual repricing.
+            </p>
+            <div class="capability-tag">Velocity &middot; Spread &middot; Floor signals</div>
+          </article>
+
+          <article class="capability-card reveal">
+            <span class="capability-num">03</span>
+            <svg class="capability-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+              <line x1="12" y1="22.08" x2="12" y2="12" />
+            </svg>
+            <h3 class="capability-title">Fulfillment Automation</h3>
+            <p class="capability-desc">
+              Connects automated card-sorting hardware with multi-channel order workflows to streamline picking, packing, and shipping.
+            </p>
+            <div class="capability-tag">Bin routing &middot; Order pick-lists</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow-section" id="workflow">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">02 / End-to-End Pipeline</span>
+          <h2 class="section-title">From scanned card to shipped order.</h2>
+          <p class="section-lead">
+            Select each stage to inspect how Orange Mana structures SKU records, pricing signals, and fulfillment routing behind the scenes.
+          </p>
+        </div>
+
+        <div class="workflow-layout reveal">
+          <div class="workflow-tabs" role="tablist" aria-label="Workflow stages">
+            <button
+              type="button"
+              class="workflow-tab"
+              role="tab"
+              id="workflow-step-1"
+              aria-selected="true"
+              aria-controls="workflow-panel-1"
+              data-panel="workflow-panel-1"
+              tabindex="0"
+            >
+              <span class="workflow-tab-num">STEP 01</span>
+              <span class="workflow-tab-title">Catalog Normalization</span>
+              <span class="workflow-tab-desc">Resolve edition, collector number, finish, and condition into a single canonical SKU.</span>
+            </button>
+
+            <button
+              type="button"
+              class="workflow-tab"
+              role="tab"
+              id="workflow-step-2"
+              aria-selected="false"
+              aria-controls="workflow-panel-2"
+              data-panel="workflow-panel-2"
+              tabindex="-1"
+            >
+              <span class="workflow-tab-num">STEP 02</span>
+              <span class="workflow-tab-title">Market Pricing</span>
+              <span class="workflow-tab-desc">Evaluate recent sales, trend direction, and velocity before committing a listing price.</span>
+            </button>
+
+            <button
+              type="button"
+              class="workflow-tab"
+              role="tab"
+              id="workflow-step-3"
+              aria-selected="false"
+              aria-controls="workflow-panel-3"
+              data-panel="workflow-panel-3"
+              tabindex="-1"
+            >
+              <span class="workflow-tab-num">STEP 03</span>
+              <span class="workflow-tab-title">Fulfillment Sync</span>
+              <span class="workflow-tab-desc">Assign physical bin coordinates and push reconciled stock straight to active marketplaces.</span>
+            </button>
+          </div>
+
+          <div class="inspector">
+            <div class="inspector-header">
+              <span id="inspector-stage-label">STAGE 01 / CATALOG NORMALIZATION</span>
+              <span class="inspector-status" id="inspector-stage-state">SKU INDEXED</span>
+            </div>
+
+            <div class="inspector-body">
+              <div
+                class="inspector-pane"
+                role="tabpanel"
+                id="workflow-panel-1"
+                aria-labelledby="workflow-step-1"
+              >
+                <h3 class="inspector-title">Canonical SKU Record</h3>
+                <p class="inspector-sub">Illustrative schema normalized from optical card intake.</p>
+                <div class="spec-rows">
+                  <div class="spec-row">
+                    <span class="spec-key">sku_id</span>
+                    <span class="spec-val is-accent">OM-M26-0142-FOIL-NM</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">set_code</span>
+                    <span class="spec-val">Core Expansion (M26)</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">rarity</span>
+                    <span class="spec-val">Rare / Collector #0142</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">finish</span>
+                    <span class="spec-val">Traditional Foil</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">condition</span>
+                    <span class="spec-val is-positive">Near Mint (Verified)</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">marketplace_map</span>
+                    <span class="spec-val">Synced across connected channels</span>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="inspector-pane"
+                role="tabpanel"
+                id="workflow-panel-2"
+                aria-labelledby="workflow-step-2"
+                hidden
+              >
+                <h3 class="inspector-title">Pricing &amp; Velocity Signal</h3>
+                <p class="inspector-sub">Illustrative 30-day secondary market snapshot for SKU prioritization.</p>
+                <div class="sparkline-box">
+                  <div class="sparkline-top">
+                    <span class="sparkline-price">$14.80</span>
+                    <span class="sparkline-delta">+11.3% (30d)</span>
+                  </div>
+                  <svg class="sparkline-svg" viewBox="0 0 360 76" fill="none" aria-label="Illustrative 30-day pricing trend line">
+                    <line x1="0" y1="62" x2="360" y2="62" stroke="#332e29" stroke-width="1" />
+                    <line x1="0" y1="34" x2="360" y2="34" stroke="#332e29" stroke-width="1" stroke-dasharray="3 4" />
+                    <polyline
+                      points="0,58 40,54 80,57 120,46 160,48 200,36 240,40 280,24 320,27 360,12"
+                      stroke="#E85D1A"
+                      stroke-width="2.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <circle cx="360" cy="12" r="4" fill="#E85D1A" />
+                  </svg>
+                  <div class="sparkline-labels">
+                    <span>Day 1</span>
+                    <span>Day 15</span>
+                    <span>Day 30</span>
+                  </div>
+                </div>
+                <div class="spec-rows">
+                  <div class="spec-row">
+                    <span class="spec-key">sell_through</span>
+                    <span class="spec-val is-positive">High Demand</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">repricing_rule</span>
+                    <span class="spec-val">Match lowest verified NM + floor guard</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">listing_action</span>
+                    <span class="spec-val is-accent">Auto-update queued</span>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="inspector-pane"
+                role="tabpanel"
+                id="workflow-panel-3"
+                aria-labelledby="workflow-step-3"
+                hidden
+              >
+                <h3 class="inspector-title">Hardware Bin &amp; Order Sync</h3>
+                <p class="inspector-sub">Illustrative pick-and-pack routing connected to sorting hardware.</p>
+                <div class="spec-rows">
+                  <div class="spec-row">
+                    <span class="spec-key">sorter_bin</span>
+                    <span class="spec-val is-accent">Tray B &middot; Row 04 &middot; Slot 12</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">pick_batch</span>
+                    <span class="spec-val">Sorted alphabetically by set &amp; name</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">order_status</span>
+                    <span class="spec-val is-positive">Ready to pack</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">stock_sync</span>
+                    <span class="spec-val">Quantity decremented globally</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">packing_slip</span>
+                    <span class="spec-val">Verified against SKU barcode</span>
+                  </div>
+                  <div class="spec-row">
+                    <span class="spec-key">dispatch_queue</span>
+                    <span class="spec-val">Merged into daily carrier manifest</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="reveal">
+          <span class="section-index">03 / About Orange Mana</span>
+          <h2 class="section-title">Software engineered for the reality of single-card fulfillment.</h2>
+        </div>
+
+        <div class="about-body reveal">
+          <p>
+            Managing tens of thousands of low-margin, high-velocity trading card SKUs creates operational bottlenecks for modern game stores and distributors.
+          </p>
+          <p>
+            Based in Syracuse, NY, Orange Mana develops cloud-backed data pipelines and inventory automation software designed specifically for the trading card secondary market.
+          </p>
+
+          <div class="about-details">
+            <div>
+              <div class="about-detail-label">Location</div>
+              <div class="about-detail-value">Syracuse, New York</div>
+            </div>
+            <div>
+              <div class="about-detail-label">Focus</div>
+              <div class="about-detail-value">Catalog, Pricing &amp; Sorting</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-card reveal">
+        <div>
+          <span class="section-index">04 / Contact</span>
+          <h2 class="contact-title">Talk to the Orange Mana team.</h2>
+          <p class="contact-lead">
+            Reach out for platform inquiries, retailer workflows, or integration questions at
+            <strong>hello@orangemana.com</strong>.
+          </p>
+        </div>
+
+        <div>
+          <div class="contact-actions">
+            <a class="btn-primary" href="mailto:hello@orangemana.com" id="contact-email-cta">Email Our Team</a>
+            <button type="button" class="btn-secondary" id="copy-email-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span class="copy-btn-label">Copy Email</span>
+            </button>
+          </div>
+          <div class="copy-feedback" id="copy-email-feedback" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal-section" aria-label="Legal policies">
+      <div class="container legal-grid">
+        <div class="legal-item" id="privacy">
+          <h3>Privacy Policy</h3>
+          <p>
+            Orange Mana collects only the contact information you voluntarily provide via email inquiries. We do not sell or rent user information to third parties.
+          </p>
+        </div>
+        <div class="legal-item" id="terms">
+          <h3>Terms of Service</h3>
+          <p>
+            Information on this site is provided for general informational purposes regarding Orange Mana's software and platform services.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="22" height="22" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="#141311" />
+          <path d="M16 5.5L25 16L16 26.5L7 16L16 5.5Z" fill="#E85D1A" />
+          <path d="M16 10.5L20.75 16L16 21.5L11.25 16L16 10.5Z" fill="#141311" />
+          <circle cx="16" cy="16" r="1.75" fill="#FAF8F5" />
+        </svg>
+        <span>&copy; 2026 Orange Mana. All rights reserved.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="mailto:hello@orangemana.com">hello@orangemana.com</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+      </div>
     </div>
   </footer>
+
+  <script src="./script.js" defer></script>
 </body>
 </html>
